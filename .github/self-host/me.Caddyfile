@@ -19,13 +19,8 @@ https://me.ndkhrapov.net {
 		@links_alias path /links /links/ /links/index.html /links/directory.html /landing/links/en /landing/links/ru
 		redir @links_alias "/#links" 308
 
-		@gravatar path /header.webp /profile.webp /gravatar.css
-		@unexpected not path / /styles.css /profile.js /favicon.svg /header.webp /profile.webp /gravatar.css
+		@unexpected not path / /favicon.svg
 		error @unexpected 404
-		file_server @gravatar {
-			root /srv/.gravatar/current
-			pass_thru
-		}
 		file_server {
 			root /srv/me
 		}
