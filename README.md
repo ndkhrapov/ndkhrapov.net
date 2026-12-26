@@ -1,10 +1,9 @@
 # ndkhrapov.net
 
-Personal landing page: plain static files (`index.html`, `styles.css` and the social icon SVGs). There is no build step.
-
-The public link directory lives in `me/index.html` and opens below the
-profile at [me.ndkhrapov.net](https://me.ndkhrapov.net/). Former directory
-addresses redirect to the Links section on that page.
+The plain HTML link directory lives in `me/index.html` and is served at
+[me.ndkhrapov.net](https://me.ndkhrapov.net/). It has six main links followed
+by an alphabetical list of other profiles. The apex homepage redirects there,
+and former directory addresses go directly to the links.
 
 ## Hosting and deploy
 
